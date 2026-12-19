@@ -1,11 +1,11 @@
 package io.github.dmzotov1986.sunalarmssetter;
 
 import android.app.Activity;
-import android.location.Location;
 import android.os.Bundle;
 import android.widget.TextView;
-import com.luckycatlabs.sunrisesunset.SunriseSunsetCalculator;
 import java.util.Calendar;
+import com.luckycatlabs.sunrisesunset.SunriseSunsetCalculator;
+import com.luckycatlabs.sunrisesunset.dto.Location;
 
 public class MainActivity extends Activity {
   @Override
