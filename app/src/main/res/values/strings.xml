@@ -2,4 +2,6 @@
 <resources>
     <string name="app_name">Будильники по Солнцу</string>
     <string name="central_text">Установка будильников…</string>
+    <string name="latitude_degrees">Градусы широты</string>
+    <string name="longitude_degrees">Градусы долготы</string>
 </resources>
