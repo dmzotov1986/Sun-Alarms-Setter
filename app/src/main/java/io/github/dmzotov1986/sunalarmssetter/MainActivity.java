@@ -12,11 +12,14 @@ public class MainActivity extends Activity {
   protected void onCreate(Bundle savedInstanceState) {
     super.onCreate(savedInstanceState);
     setContentView(R.layout.activity_main);
-    TextView central_text = findViewById(R.id.central_text);
+    TextView data_text = findViewById(R.id.data_text);
     Location location = new Location("39.9522222", "-75.1641667");
     SunriseSunsetCalculator calculator = new SunriseSunsetCalculator(location, "America/New_York");
     String officialSunrise = calculator.getOfficialSunriseForDate(Calendar.getInstance());
     Calendar officialSunset = calculator.getOfficialSunsetCalendarForDate(Calendar.getInstance());
- central_text.setText(officialSunrise);
+    data_text.setText(officialSunrise);
+  }
+  static void ensureData(){
+    
   }
 }
