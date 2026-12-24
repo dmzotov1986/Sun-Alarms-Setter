@@ -19,7 +19,4 @@ public class MainActivity extends Activity {
     Calendar officialSunset = calculator.getOfficialSunsetCalendarForDate(Calendar.getInstance());
     data_text.setText(officialSunrise);
   }
-  static void ensureData(){
-    
-  }
 }
